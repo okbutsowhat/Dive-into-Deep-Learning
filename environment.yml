@@ -1,0 +1,15 @@
+name: d2l-practice
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip
+  - ipykernel
+  - jupyterlab
+  - notebook
+  - nbclient
+  - nbformat
+  - "numpy<2"
+  - matplotlib
+  - pandas
+  - scikit-learn

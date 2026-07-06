@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Learning artifacts that may be large or regenerated
+data/*
+!data/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+references/d2l-zh/
+references/d2l-zh-*.zip
+
+# Notebook execution exports
+*.nbconvert.ipynb
